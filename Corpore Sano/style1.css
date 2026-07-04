@@ -1,0 +1,318 @@
+*{
+    margin: 0;
+    padding: 0; 
+    font-family: 'Poppins', sans-serif;
+
+}
+.header{
+    min-height: 100vh;
+    width: 100%;
+    background-image: linear-gradient( rgba(11, 11, 11, 0.75), rgba(11, 11, 11, 0.75)), url(slike/pozadina3.jpg);
+    background-position: center;
+    background-size: cover;
+    position:relative;
+}
+nav {
+    display: flex;
+    padding: 1% 6%;
+    justify-content: space-between;
+    align-items: center;
+}
+nav img {
+    width: 100px;
+}
+.nav-links{
+    flex:1;
+    text-align: right;
+}
+.nav-links ul li{
+    list-style: none;
+    display: inline-block;
+    padding: 8px 12px;
+    position: relative;
+}
+.nav-links ul li a{
+   
+    color: #fff;
+    text-decoration: none;
+    font-size: 18px;
+    
+}
+.nav-links ul li::after {
+    content: "";
+    width: 0%;
+    height: 3px;
+    background: #ec755d;
+    display: block;
+    margin: auto;
+    transition: 0.5s;
+    
+}
+.nav-links ul li:hover::after {
+    width:100%;
+    
+}
+.text-box {
+    width:90%;
+    color:#fff;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    text-align: center;
+
+}
+.text-box h1 {
+    font-size: 65px;
+
+}
+.text-box p {
+    margin: 10px 0 40px;
+    font-size: 14px;
+    color: white;    
+    
+}
+.aladugme {
+    display: inline-block;
+    text-decoration: none;
+    color: white;
+    border: 3px solid gray;
+    padding: 12px 35px;
+    font-size: 13px;
+    background: transparent;
+    position: relative;
+    cursor: pointer;
+
+}
+.aladugme:hover {
+    border: 3px solid #ec755d;
+    background: #ec755d;
+    color: black;
+    transition: 1s;
+}
+
+.zaduzenost {
+    width: 80%;
+    margin: auto;
+    text-align: center;
+    padding-top: 100px;
+    
+}
+h1{
+    font-size: 36px;
+    font-weight: 600;
+
+}
+p{
+    color: gray;
+    font-size: 15px;
+    font-weight: 100;
+    line-height: 22px;
+    padding: 10px;
+}
+.row{
+    margin-top: 2%;
+    display: flex;
+    justify-content: space-between;
+    
+}
+.kolone  {
+    flex-basis: 31%;
+    background-color: #90EE90		;
+    border-radius: 10px;
+    margin-bottom: 5%;
+    padding: 20px 12px;
+    box-sizing: border-box;
+}
+h3 {
+    text-align: center;
+    font-size: 30px;
+    font-weight: bold;
+    margin: 15px 0;
+
+}
+.kolone:hover{
+    box-shadow: 0 0 20px 0  rgba(0, 0, 0, 0.4);
+}
+.footer{
+    width: 100%;
+    text-align: center;
+    padding: 30px 0;
+    margin-top: 3%;
+    
+}
+.footer h6{
+    margin-bottom: 25;
+    margin-top: 20;
+    font-weight: 600;
+}
+
+/*----------O NAMA --------------*/
+
+.sub-header {
+    height: 80vh;
+    width: 100%;
+    background-image: linear-gradient( rgba(11, 11, 11, 0.85), rgba(11, 11, 11, 0.85)), url(slike/pozadina4.jpg);
+    background-position: center;
+    background-size: cover;
+    text-align: center;
+    color: #fff;
+    
+}
+.sub-header h1 {
+    margin-top: 1px;
+
+
+}
+.row2{
+    margin: 5%;
+    display: flex;
+    justify-content: space-between;
+    
+}
+.kolone2  {
+    flex-basis: 40%;
+    background-color:  #b3ffcc;
+    border-radius: 5px;
+    margin-bottom: 5%;
+    padding: 20px 12px;
+    box-sizing: border-box;
+}
+/*---------------PROIZVODI----------------*/
+
+.proizvodi-header {
+    height: 80vh;
+    width: 100%;
+    background-image: linear-gradient( rgba(11, 11, 11, 0.85), rgba(11, 11, 11, 0.85)), url(slike/pozadina5.jpg);
+    background-position: center;
+    background-size: cover;
+    text-align: center;
+    color: #fff;
+    
+}
+.row3 {
+    margin: 5%;
+    display: flex;
+    justify-content: space-between;
+    
+    
+}
+.kolone3  {
+    flex-basis: 49%;
+    background-color:  #b3ffcc;
+    border-radius: 25px;
+    margin-bottom: 5%;
+    margin-top: 5%;
+    padding: 20px 12px;
+    box-sizing: border-box;
+
+}
+.kolone3:hover{
+    box-shadow: 0 0 20px 0  rgba(0, 0, 0, 0.4);
+}
+table{
+    border-collapse: separate;
+    border-spacing: 5px;
+    width: 95%;
+    margin: auto;
+}
+table td {
+    background-color: #b3ffcc;
+    text-align: center;
+    
+    font-weight: bold;
+    width: 200px;
+    vertical-align:middle;
+    color: gray;  
+}
+table img {
+    background-size: cover;
+    
+
+}
+
+tr {
+    height: 200px;
+    border: 1px black;
+}
+.sjenka:hover{
+    box-shadow: 0 0 20px 0  rgba(0, 0, 0, 0.4);
+}
+.marq{
+    margin-top: 3%;
+    color: gray;
+}
+/*-----------KONTAKT-----------*/
+
+.kontakt-header {
+    height: 80vh;
+    width: 100%;
+    background-image: linear-gradient( rgba(24, 24, 23, 0.793), rgba(11, 11, 10, 0.709)), url(slike/pozadina7.jpg);
+    background-position: center;
+    background-size: cover;
+    text-align: center;
+    color: #fff;
+}
+.lokacija {
+    width: 80%;
+    margin: auto;
+    padding: 80px 0 ;
+}
+.lokacija iframe {
+    width: 100%;
+}
+.kontaktiranje {
+    width: 80%;
+    margin: auto;
+
+}
+.kontakt-kolona {
+    flex-basis: 48%;
+    margin-bottom: 30px;
+
+}
+.kontakt-kolona div {
+    display:flex;
+    align-items:center;
+    margin-top: 40px;
+}
+.kontakt-kolona div i {
+    font-size: 28px;
+    color: #ff4d4d   ;
+    margin: 10px;
+    margin-right: 30px;
+
+}
+.kontakt-kolona div p{
+    padding: 0;
+}
+.kontakt-kolona div h5 {
+    font-size: 20px;
+    margin-bottom: 5px;
+    color: #555;
+    font-weight: 400;
+}
+.kontakt-kolona input, .kontakt-kolona textarea {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 15px;
+    outline: none;
+    border: 1px solid #ccc;
+}
+.kontaktdugme {
+    display: inline-block;
+    text-decoration: none;
+    border: 3px solid gray;
+    padding: 12px 34px;
+    font-size: 13px;
+    background: #ff4d4d ;
+    position: relative;
+    cursor: pointer;
+
+}
+.kontaktdugme:hover {
+    box-shadow: 0 0 20px 0  rgba(0, 0, 0, 0.4);
+
+}
+
+
